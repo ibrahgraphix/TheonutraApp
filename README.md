@@ -476,7 +476,7 @@ This project demonstrates practical software engineering concepts:
 
 **Ibrahim Suphian Shelukindo**
 
-Full-Stack Developer | Founder & CEO, Tanzania Apps Solutions
+Full-Stack Developer
 
 - GitHub: [@ibrahgraphix](https://github.com/ibrahgraphix)
 - LinkedIn: [Ibrahim Shelukindo](https://www.linkedin.com/in/ibrahim-shelukindo-a8a496225/)
