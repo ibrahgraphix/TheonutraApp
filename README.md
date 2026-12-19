@@ -451,33 +451,7 @@ The test coverage areas include:
 
 These domain-specific tests support the validation of important business workflows.
 
-## 13. Screenshots
-
-Add application screenshots under a `docs/screenshots/` directory.
-
-```text
-docs/
-└── screenshots/
-    ├── login.png
-    ├── home-dashboard.png
-    ├── products.png
-    ├── orders.png
-    ├── wallet.png
-    ├── team-management.png
-    └── analytics.png
-```
-
-Display selected screens here:
-
-| Dashboard | Products |
-|---|---|
-| ![Dashboard](docs/screenshots/home-dashboard.png) | ![Products](docs/screenshots/products.png) |
-
-| Orders | Wallet |
-|---|---|
-| ![Orders](docs/screenshots/orders.png) | ![Wallet](docs/screenshots/wallet.png) |
-
-## 14. Engineering Considerations
+## 13. Engineering Considerations
 
 This project demonstrates practical software engineering concepts:
 
@@ -490,7 +464,7 @@ This project demonstrates practical software engineering concepts:
 - **External integrations:** Supporting media and communication services.
 - **Type safety:** TypeScript across application and backend codebases.
 
-## 15. Future Improvements
+## 14. Future Improvements
 
 - Expanded business analytics.
 - Improved real-time distributor communication.
@@ -498,14 +472,14 @@ This project demonstrates practical software engineering concepts:
 - Further optimization of mobile application performance.
 - Expanded automated integration testing.
 
-## 16. Author
+## 15. Author
 
 **Ibrahim Suphian Shelukindo**
 
 Full-Stack Developer | Founder & CEO, Tanzania Apps Solutions
 
 - GitHub: [@ibrahgraphix](https://github.com/ibrahgraphix)
-- LinkedIn: [Your LinkedIn Profile]([https://www.linkedin.com/](https://www.linkedin.com/in/ibrahim-shelukindo-a8a496225/))
+- LinkedIn: [Ibrahim Shelukindo](https://www.linkedin.com/in/ibrahim-shelukindo-a8a496225/)
 
 ---
 
